@@ -1,22 +1,15 @@
 # EmpresaDev — site da NovaDev Solutions
 
-Site institucional estático da NovaDev Solutions, a marca usada nas páginas, feito como estudo de layout e portfólio.
+Este é o site institucional que montei para a NovaDev Solutions, a marca que uso nos meus estudos de desenvolvimento web. Fiz o projeto como estudo de layout e portfólio: queria praticar a construção de um site completo, com identidade visual própria e as páginas que um site de empresa costuma ter.
 
-São quatro páginas ligadas pelo menu: início (`index.html`), sobre (`sobre.html`), serviços (`servicos.html`) e contato/equipe (`contato.html`), com imagens em `imagens/` e um único `css/style.css` próprio por cima das bibliotecas.
+São quatro páginas ligadas pelo menu — início, sobre, serviços e contato/equipe — com as imagens em `imagens/` e um `css/style.css` meu por cima das bibliotecas. Usei o MDBootstrap (MDB UI Kit) e o Font Awesome via CDN, junto com a fonte Rubik Storm, do Google Fonts, para dar o tom visual da marca. É um site estático, sem back-end: o foco aqui foi a apresentação, a organização das páginas e o acabamento do layout.
 
-## Stack
-
-- HTML e CSS
-- MDBootstrap (MDB UI Kit) e Font Awesome via CDN
-- Fonte Rubik Storm, do Google Fonts
-- Sem backend: não há formulário com envio nem código de servidor neste repositório
+Gosto de manter este repositório como registro dessa etapa, porque ele mostra bem como eu pensava a estrutura de um site institucional quando o montei.
 
 ## Como abrir
 
-Abra o `index.html` no navegador ou sirva a pasta com um servidor estático qualquer. É preciso estar conectado à internet para as bibliotecas e a fonte carregarem do CDN; sem isso, o layout fica quebrado.
+Abra o `index.html` no navegador ou sirva a pasta com um servidor estático qualquer. Como as bibliotecas e a fonte vêm de CDN, é preciso estar conectado à internet para o layout carregar do jeito que foi desenhado.
 
-## Estado do projeto
+---
 
-Registro de estudo/portfólio, sem manutenção ativa neste repositório. O conteúdo das páginas é apresentação da marca e dos serviços oferecidos no papel — não é um sistema em produção nem prova de clientes atendidos.
-
-Autor: Silvio Calixto da Silva — [LinkedIn](https://www.linkedin.com/in/silviocalixto/)
+Silvio Calixto da Silva — [LinkedIn](https://www.linkedin.com/in/silviocalixto/)
